@@ -6,7 +6,10 @@ function Card({ className, ...props }: React.ComponentProps<'div'>): React.JSX.E
   return (
     <div
       data-slot="card"
-      className={cn('bg-card text-card-foreground flex flex-col gap-6 rounded-lg border py-6 shadow-sm', className)}
+      className={cn(
+        'flex flex-col gap-6 rounded-lg bg-card py-6 text-card-foreground shadow-[inset_0_0_0_1px_color-mix(in_srgb,var(--border)_58%,transparent),0_1px_2px_color-mix(in_srgb,var(--foreground)_6%,transparent)]',
+        className
+      )}
       {...props}
     />
   )

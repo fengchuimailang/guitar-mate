@@ -64,6 +64,7 @@ function createWindow(): void {
     minHeight: 620,
     show: false,
     title: 'Guitarmate',
+    icon: join(__dirname, '../../resources/icon.png'),
     frame: false,
     titleBarStyle: 'hidden',
     autoHideMenuBar: true,

@@ -2,7 +2,7 @@ type ThemeSource = 'system' | 'light' | 'dark'
 
 declare global {
   interface Window {
-    guitarmate: {
+    guitarmate?: {
       platform: NodeJS.Platform
       window: {
         minimize: () => void
